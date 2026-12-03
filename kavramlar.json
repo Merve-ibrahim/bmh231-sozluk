@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını IP adreslerine çeviren sistemdir.",
+    "ornek": "Tarayıcıya bo z ok.edu.tr yazınca DNS sunucusu IP adresini bulur."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Web tarayıcısı ile sunucu arasında bilgi aktarılmasını sağlayan protokoldür.",
+    "ornek": "Bir web sitesini açtığımızda tarayıcı sunucuya HTTP isteği gönderebilir."
+  },
+  {
+    "id": 3,
+    "terim": "Durum Kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun gelen isteğe verdiği sonucu gösteren sayıdır.",
+    "ornek": "200 kodu isteğin başarılı olduğunu gösterir."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Version Control System",
+    "hafta": 4,
+    "tanim": "Kodlarda yapılan değişiklikleri takip etmek için kullanılan bir versiyon kontrol sistemidir.",
+    "ornek": "Bir projede yaptığım değişiklikleri Git ile kaydedebilirim."
+  },
+  {
+    "id": 5,
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "Kodlarımızı internet üzerinde saklamamızı ve başkalarıyla paylaşmamızı sağlayan platformdur.",
+    "ornek": "Yaptığım web programlama projesini GitHub üzerinde paylaşabilirim."
+  },
+  {
+    "id": 6,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 5,
+    "tanim": "Web sayfalarının yapısını oluşturmak için kullanılan işaretleme dilidir.",
+    "ornek": "Bir web sayfasına başlık eklemek için h1 etiketi kullanılır."
+  },
+  {
+    "id": 7,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 5,
+    "tanim": "Web sayfalarının renklerini, yazılarını ve görünümünü düzenlemek için kullanılır.",
+    "ornek": "Bir başlığın rengini CSS ile mavi yapabilirim."
+  },
+  {
+    "id": 8,
+    "terim": "JavaScript",
+    "ingilizce": "JavaScript",
+    "hafta": 6,
+    "tanim": "Web sayfalarına hareket ve etkileşim kazandıran programlama dilidir.",
+    "ornek": "Bir butona tıklandığında mesaj göstermek için JavaScript kullanabilirim."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML sayfasındaki elemanların JavaScript ile değiştirilmesini sağlayan yapıdır.",
+    "ornek": "JavaScript ile bir paragrafın yazısını DOM kullanarak değiştirebilirim."
+  },
+  {
+    "id": 10,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Farklı yazılımların birbiriyle iletişim kurmasını sağlayan arayüzdür.",
+    "ornek": "Bir hava durumu uygulaması API ile hava bilgilerini alabilir."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri düzenli bir şekilde saklamak ve aktarmak için kullanılan veri formatıdır.",
+    "ornek": "Bir öğrencinin adı ve numarası JSON formatında saklanabilir."
+  },
+  {
+    "id": 12,
+    "terim": "Fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile sunucuya istek göndermek ve veri almak için kullanılır.",
+    "ornek": "Fetch kullanarak bir API adresinden öğrenci bilgilerini alabilirim."
+  },
+  {
+    "id": 13,
+    "terim": "Promise",
+    "ingilizce": "JavaScript Promise",
+    "hafta": 7,
+    "tanim": "Asenkron işlemlerin sonucunu temsil eden JavaScript yapısıdır.",
+    "ornek": "Bir API isteği tamamlandığında Promise ile gelen veriyi kullanabilirim."
+  },
+  {
+    "id": 14,
+    "terim": "Frontend Framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 9,
+    "tanim": "Web sitelerinin kullanıcı arayüzünü daha kolay geliştirmek için kullanılan hazır yapılardır.",
+    "ornek": "Bir web projesinde Angular kullanarak sayfalar oluşturabilirim."
+  },
+  {
+    "id": 15,
+    "terim": "React",
+    "ingilizce": "React Library",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzleri oluşturmak için kullanılan JavaScript kütüphanesidir.",
+    "ornek": "React ile bir web sayfasında tekrar kullanılabilen buton bileşeni oluşturabilirim."
+  }
+]
