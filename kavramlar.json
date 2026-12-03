@@ -6,7 +6,7 @@
     "ingilizce": "Domain Name System",
     "hafta": 3,
     "tanim": "Alan adlarını IP adreslerine çeviren sistemdir.",
-    "ornek": "Tarayıcıya bo z ok.edu.tr yazınca DNS sunucusu IP adresini bulur."
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca DNS sunucusu IP adresini bulur."
   },
   {
     "id": 2,
