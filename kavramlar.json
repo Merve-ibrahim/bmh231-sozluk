@@ -119,5 +119,88 @@
     "hafta": 9,
     "tanim": "Kullanıcı arayüzleri oluşturmak için kullanılan JavaScript kütüphanesidir.",
     "ornek": "React ile bir web sayfasında tekrar kullanılabilen buton bileşeni oluşturabilirim."
-  }
+  },
+
+
+  {
+    "id": 16,
+    "terim": "CSR",
+    "ingilizce": "Client Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın içeriğinin tarayıcıda JavaScript kullanılarak oluşturulmasıdır.",
+    "ornek": "Bir web sitesinin içeriğinin tarayıcıda JavaScript ile gösterilmesi."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server Side Rendering",
+    "hafta": 10,
+    "tanim": "Web sayfasının sunucuda hazırlanıp tarayıcıya gönderilmesidir.",
+    "ornek": "Kullanıcı bir sayfayı açtığında sunucunun hazır HTML göndermesi."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Web sayfalarının önceden hazırlanıp statik dosyalar olarak saklanmasıdır.",
+    "ornek": "Bir tanıtım sayfasının önceden HTML olarak hazırlanması."
+  },
+  {
+    "id": 19,
+    "terim": "Next.js",
+    "ingilizce": "React Framework",
+    "hafta": 10,
+    "tanim": "React kullanarak web uygulamaları geliştirmeye yardımcı olan bir framework'tür.",
+    "ornek": "Next.js ile bir web sitesi oluşturmak."
+  },
+  {
+    "id": 20,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan gelen HTML sayfasına JavaScript ile etkileşim kazandırılmasıdır.",
+    "ornek": "Sayfadaki bir butonun JavaScript ile tıklanabilir hale gelmesi."
+  },
+  {
+    "id": 21,
+    "terim": "Backend",
+    "ingilizce": "Backend Development",
+    "hafta": 11,
+    "tanim": "Bir uygulamanın sunucu tarafında çalışan bölümüdür.",
+    "ornek": "Kullanıcının giriş bilgilerinin sunucuda kontrol edilmesi."
+  },
+  {
+    "id": 22,
+    "terim": "Node.js",
+    "ingilizce": "JavaScript Runtime",
+    "hafta": 11,
+    "tanim": "JavaScript kodlarını tarayıcı dışında çalıştırmayı sağlayan ortamdır.",
+    "ornek": "Node.js ile basit bir web sunucusu oluşturmak."
+  },
+  {
+    "id": 23,
+    "terim": "Express.js",
+    "ingilizce": "Web Framework",
+    "hafta": 11,
+    "tanim": "Node.js ile web uygulamaları ve API geliştirmeyi kolaylaştıran bir framework'tür.",
+    "ornek": "Express.js ile bir API adresi oluşturmak."
+  },
+  {
+    "id": 24,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstek ile cevap arasındaki işlemleri yapan ara yazılımdır.",
+    "ornek": "Bir kullanıcının giriş yapıp yapmadığını kontrol etmek."
+  },
+  {
+  "id": 25,
+  "terim": "ORM",
+  "ingilizce": "Object-Relational Mapping",
+  "hafta": 11,
+  "tanim": "Veritabanındaki tabloları programlama dilindeki nesneler gibi kullanmayı sağlayan yapıdır.",
+  "ornek": "ORM kullanarak veritabanındaki Kavram tablosundaki bilgileri nesneler üzerinden alabilirim."
+}
+
 ]
