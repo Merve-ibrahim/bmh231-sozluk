@@ -120,8 +120,6 @@
     "tanim": "Kullanıcı arayüzleri oluşturmak için kullanılan JavaScript kütüphanesidir.",
     "ornek": "React ile bir web sayfasında tekrar kullanılabilen buton bileşeni oluşturabilirim."
   },
-
-
   {
     "id": 16,
     "terim": "CSR",
@@ -195,12 +193,91 @@
     "ornek": "Bir kullanıcının giriş yapıp yapmadığını kontrol etmek."
   },
   {
-  "id": 25,
-  "terim": "ORM",
-  "ingilizce": "Object-Relational Mapping",
-  "hafta": 11,
-  "tanim": "Veritabanındaki tabloları programlama dilindeki nesneler gibi kullanmayı sağlayan yapıdır.",
-  "ornek": "ORM kullanarak veritabanındaki Kavram tablosundaki bilgileri nesneler üzerinden alabilirim."
-}
-
+    "id": 25,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanındaki tabloları programlama dilindeki nesneler gibi kullanmayı sağlayan yapıdır.",
+    "ornek": "ORM kullanarak veritabanındaki Kavram tablosundaki bilgileri nesneler üzerinden alabilirim."
+  },
+  {
+    "id": 26,
+    "terim": "Event",
+    "ingilizce": "JavaScript Event",
+    "hafta": 6,
+    "tanim": "Kullanıcının sayfada yaptığı işlemleri temsil eder.",
+    "ornek": "Bir butona tıklamak bir event örneğidir."
+  },
+  {
+    "id": 27,
+    "terim": "Event Listener",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Bir olay gerçekleştiğinde çalışacak kodu belirler.",
+    "ornek": "addEventListener ile butona tıklama olayı ekleyebilirim."
+  },
+  {
+    "id": 28,
+    "terim": "Async/Await",
+    "ingilizce": "Asynchronous JavaScript",
+    "hafta": 7,
+    "tanim": "Asenkron işlemleri daha kolay yazmamızı sağlar.",
+    "ornek": "Fetch işleminin sonucunu await ile bekleyebilirim."
+  },
+  {
+    "id": 29,
+    "terim": "Responsive Design",
+    "ingilizce": "Responsive Web Design",
+    "hafta": 8,
+    "tanim": "Web sayfasının farklı ekran boyutlarına uyum sağlamasıdır.",
+    "ornek": "Bir web sitesinin telefonda düzgün görünmesi."
+  },
+  {
+    "id": 30,
+    "terim": "Media Query",
+    "ingilizce": "CSS Media Query",
+    "hafta": 8,
+    "tanim": "Ekran boyutuna göre farklı CSS kuralları uygulamayı sağlar.",
+    "ornek": "Telefon ekranında kartları tek sütun gösterebilirim."
+  },
+  {
+    "id": 31,
+    "terim": "Component",
+    "ingilizce": "UI Component",
+    "hafta": 9,
+    "tanim": "Arayüzde tekrar kullanılabilen bağımsız bir parçadır.",
+    "ornek": "Bir web sitesinde aynı buton tasarımını tekrar kullanabilirim."
+  },
+  {
+    "id": 32,
+    "terim": "HTTP Request",
+    "ingilizce": "HTTP Request",
+    "hafta": 10,
+    "tanim": "İstemcinin sunucudan bilgi istemek veya veri göndermek için yaptığı istektir.",
+    "ornek": "Tarayıcının bir web sayfasını açmak için sunucuya istek göndermesi."
+  },
+  {
+    "id": 33,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "HTTP üzerinden veri alışverişi yapılmasını sağlayan API yaklaşımıdır.",
+    "ornek": "Bir uygulamanın REST API ile öğrenci bilgilerini alması."
+  },
+  {
+    "id": 34,
+    "terim": "CORS",
+    "ingilizce": "Cross-Origin Resource Sharing",
+    "hafta": 12,
+    "tanim": "Farklı kaynaklardan gelen isteklere erişim kurallarını belirler.",
+    "ornek": "Bir web sitesinin başka bir sunucudan veri alması."
+  },
+  {
+    "id": 35,
+    "terim": "Deployment",
+    "ingilizce": "Deployment",
+    "hafta": 12,
+    "tanim": "Bir web projesinin internet üzerinden kullanılabilir hale getirilmesidir.",
+    "ornek": "Web sitemi GitHub Pages ile yayınlayabilirim."
+  }
 ]
