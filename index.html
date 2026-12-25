@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BMH231 Kavram Sözlüğü - Merve İbrahim</title>
     <link rel="stylesheet" href="stil.css">
+    <script src="betik.js" defer></script>
 </head>
 <body>
 
@@ -17,70 +18,26 @@
 
     <section class="arac-cubugu">
         <h2 class="sr-only">Kavram Arama ve Hafta Filtreleri</h2>
-
         <label for="arama">Kavram Ara:</label>
         <input type="search" id="arama" placeholder="Kavram yazınız...">
 
-        <button type="button">Tümü</button>
-        <button type="button">Hafta 3</button>
-        <button type="button">Hafta 4</button>
-        <button type="button">Hafta 5</button>
-        <button type="button">Hafta 6</button>
-        <button type="button">Hafta 7</button>
-        <button type="button">Hafta 8</button>
-        <button type="button">Hafta 9</button>
-        <button type="button">Hafta 10</button>
-        <button type="button">Hafta 11</button>
-
+        <button type="button" data-hafta="tum" class="secili">Tümü</button>
+        <button type="button" data-hafta="3">Hafta 3</button>
+        <button type="button" data-hafta="4">Hafta 4</button>
+        <button type="button" data-hafta="5">Hafta 5</button>
+        <button type="button" data-hafta="6">Hafta 6</button>
+        <button type="button" data-hafta="7">Hafta 7</button>
+        <button type="button" data-hafta="8">Hafta 8</button>
+        <button type="button" data-hafta="9">Hafta 9</button>
+        <button type="button" data-hafta="10">Hafta 10</button>
+        <button type="button" data-hafta="11">Hafta 11</button>
+        <button type="button" data-hafta="12">Hafta 12</button>
     </section>
 
-  
-<main>
+    <p id="durum">Kavramlar yükleniyor...</p>
+    <p id="sonuc-sayisi"></p>
 
-    <article class="kart">
-        <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
-        <p class="etiket">Hafta 3</p>
-        <p>Alan adlarını IP adreslerine çeviren sistemdir.</p>
-        <p class="ornek"><strong>Örnek:</strong> Tarayıcıya bozok.edu.tr yazınca DNS sunucusu IP adresini bulur.</p>
-    </article>
-
-    <article class="kart">
-        <h2>HTTP <span class="ingilizce">Hypertext Transfer Protocol</span></h2>
-        <p class="etiket">Hafta 3</p>
-        <p>Web tarayıcısı ile sunucu arasında bilgi aktarılmasını sağlayan protokoldür.</p>
-        <p class="ornek"><strong>Örnek:</strong> Bir web sitesini açtığımızda tarayıcı sunucuya HTTP isteği gönderebilir.</p>
-    </article>
-
-    <article class="kart">
-        <h2>Git <span class="ingilizce">Version Control System</span></h2>
-        <p class="etiket">Hafta 4</p>
-        <p>Kodlarda yapılan değişiklikleri takip etmek için kullanılan bir versiyon kontrol sistemidir.</p>
-        <p class="ornek"><strong>Örnek:</strong> Bir projede yaptığım değişiklikleri Git ile kaydedebilirim.</p>
-    </article>
-
-    <article class="kart">
-        <h2>HTML <span class="ingilizce">HyperText Markup Language</span></h2>
-        <p class="etiket">Hafta 5</p>
-        <p>Web sayfalarının yapısını oluşturmak için kullanılan işaretleme dilidir.</p>
-        <p class="ornek"><strong>Örnek:</strong> Bir web sayfasına başlık eklemek için h1 etiketi kullanılır.</p>
-    </article>
-
-    <article class="kart">
-        <h2>CSS <span class="ingilizce">Cascading Style Sheets</span></h2>
-        <p class="etiket">Hafta 5</p>
-        <p>Web sayfalarının renklerini, yazılarını ve görünümünü düzenlemek için kullanılır.</p>
-        <p class="ornek"><strong>Örnek:</strong> Bir başlığın rengini CSS ile mavi yapabilirim.</p>
-    </article>
-
-    <article class="kart">
-        <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
-        <p class="etiket">Hafta 7</p>
-        <p>Verileri düzenli bir şekilde saklamak ve aktarmak için kullanılan veri formatıdır.</p>
-        <p class="ornek"><strong>Örnek:</strong> Bir öğrencinin adı ve numarası JSON formatında saklanabilir.</p>
-    </article>
-
-</main>
-
+    <main id="kartlar"></main>
 
     <footer>
         <p>BMH231 - Web Programlama</p>
